@@ -1,0 +1,131 @@
+﻿<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>MATH WIZARDS 4EVER!</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main>
+    <section class="intro" aria-labelledby="page-title">
+      <div class="intro__content">
+        <p class="kicker">Photo timeline</p>
+        <h1 id="page-title">MATH WIZARDS 4EVER!</h1>
+        <p class="intro__range">September 2024 <span></span> 4EVER</p>
+      </div>
+    </section>
+
+    <section class="timeline" aria-label="Photo timeline">
+      <div class="arrow-layer" aria-hidden="true">
+        <svg viewBox="0 0 1200 3700" preserveAspectRatio="none">
+          <defs>
+            <filter id="rough-pencil">
+              <feTurbulence type="fractalNoise" baseFrequency="0.018" numOctaves="2" seed="8" result="noise" />
+              <feDisplacementMap in="SourceGraphic" in2="noise" scale="2.2" xChannelSelector="R" yChannelSelector="G" />
+            </filter>
+          </defs>
+
+          <path
+            class="sketch-path"
+            d="M 600 0 C 630 185 500 250 455 415 C 390 645 650 620 762 790 C 920 1030 690 1115 605 1265 C 460 1520 765 1600 800 1810 C 850 2080 525 2150 465 2350 C 388 2608 712 2695 750 2890 C 800 3160 595 3350 610 3700"
+          />
+          <path
+            class="shadow-path draw-path-clone"
+            d="M 600 0 C 630 185 500 250 455 415 C 390 645 650 620 762 790 C 920 1030 690 1115 605 1265 C 460 1520 765 1600 800 1810 C 850 2080 525 2150 465 2350 C 388 2608 712 2695 750 2890 C 800 3160 595 3350 610 3700"
+          />
+          <path
+            id="main-path"
+            class="draw-path draw-path-clone"
+            d="M 600 0 C 630 185 500 250 455 415 C 390 645 650 620 762 790 C 920 1030 690 1115 605 1265 C 460 1520 765 1600 800 1810 C 850 2080 525 2150 465 2350 C 388 2608 712 2695 750 2890 C 800 3160 595 3350 610 3700"
+          />
+          <g id="arrow-tip">
+            <path d="M -42 -24 L 0 0 L -42 24" />
+            <path d="M -30 0 L 0 0" />
+          </g>
+        </svg>
+      </div>
+
+      <div class="timeline__content">
+        <!-- Duplicate a photo-card block to add more memories. Replace the year, title, caption, and image src. -->
+        <article class="photo-card photo-card--left">
+          <time class="photo-card__year" datetime="2019">2019</time>
+          <div class="photo-card__frame">
+            <img src="https://picsum.photos/seed/memory-2019/900/1125" alt="2019 memory" loading="lazy" decoding="async" />
+            <div class="photo-card__caption">
+              <div>
+                <h2>First chapter</h2>
+                <p>A small beginning worth keeping close.</p>
+              </div>
+              <span class="photo-card__mark" aria-hidden="true"></span>
+            </div>
+          </div>
+        </article>
+
+        <article class="photo-card photo-card--right">
+          <time class="photo-card__year" datetime="2020">2020</time>
+          <div class="photo-card__frame">
+            <img src="https://picsum.photos/seed/memory-2020/900/1125" alt="2020 memory" loading="lazy" decoding="async" />
+            <div class="photo-card__caption">
+              <div>
+                <h2>New rhythm</h2>
+                <p>Windows open, plans changing, camera full.</p>
+              </div>
+              <span class="photo-card__mark" aria-hidden="true"></span>
+            </div>
+          </div>
+        </article>
+
+        <article class="photo-card photo-card--left">
+          <time class="photo-card__year" datetime="2022">2022</time>
+          <div class="photo-card__frame">
+            <img src="https://picsum.photos/seed/memory-2022/900/1125" alt="2022 memory" loading="lazy" decoding="async" />
+            <div class="photo-card__caption">
+              <div>
+                <h2>Favorite scene</h2>
+                <p>The kind of afternoon that stays bright.</p>
+              </div>
+              <span class="photo-card__mark" aria-hidden="true"></span>
+            </div>
+          </div>
+        </article>
+
+        <article class="photo-card photo-card--right">
+          <time class="photo-card__year" datetime="2024">2024</time>
+          <div class="photo-card__frame">
+            <img src="https://picsum.photos/seed/memory-2024/900/1125" alt="2024 memory" loading="lazy" decoding="async" />
+            <div class="photo-card__caption">
+              <div>
+                <h2>Big little thing</h2>
+                <p>A milestone hiding inside an ordinary day.</p>
+              </div>
+              <span class="photo-card__mark" aria-hidden="true"></span>
+            </div>
+          </div>
+        </article>
+
+        <article class="photo-card photo-card--left">
+          <time class="photo-card__year" datetime="2026">2026</time>
+          <div class="photo-card__frame">
+            <img src="https://picsum.photos/seed/memory-2026/900/1125" alt="2026 memory" loading="lazy" decoding="async" />
+            <div class="photo-card__caption">
+              <div>
+                <h2>Here now</h2>
+                <p>Right here, still becoming.</p>
+              </div>
+              <span class="photo-card__mark" aria-hidden="true"></span>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="outro" aria-label="Ending">
+      <p>and the story keeps going</p>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
